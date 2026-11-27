@@ -16,7 +16,7 @@ import com.epn.criptoapi.data.model.TrendingCoin
 class CryptoRepository {
 
     // Tu API Key de CoinGecko
-    private val apiKey = "CG-1Uo9PLe3dkEw3tYnQNVLotLx" 
+    private val apiKey = "##################" 
 
     /**
      * Obtiene la lista de criptomonedas más populares
